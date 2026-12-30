@@ -1,7 +1,7 @@
 /* Layout tokens: change these in one place */
 :root {
   --columns: 3;
-  --gutter: 20px;
+  --gutter: 15px;
   --page-margin: 20px;
 }
 
